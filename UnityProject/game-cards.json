@@ -1,0 +1,63 @@
+{
+  "last_updated": "2026-04-07T17:22:06.004714",
+  "cards": [
+    {
+      "id": "RQ-001",
+      "title": "Sistema de Cards Básico",
+      "description": "Implementar estrutura básica para sistema de cards",
+      "type": "PROGRAMMING",
+      "priority": "CRITICAL",
+      "status": "TODO",
+      "assignee": "",
+      "estimate": "8h",
+      "dependencies": [],
+      "created_at": "2026-04-07T17:22:06.001351",
+      "updated_at": "2026-04-07T17:22:06.001351"
+    },
+    {
+      "id": "RQ-002",
+      "title": "Interface de Cards",
+      "description": "Criar UI para exibir cards",
+      "type": "PROGRAMMING",
+      "priority": "CRITICAL",
+      "status": "TODO",
+      "assignee": "",
+      "estimate": "6h",
+      "dependencies": [
+        "RQ-001"
+      ],
+      "created_at": "2026-04-07T17:22:06.003359",
+      "updated_at": "2026-04-07T17:22:06.003359"
+    },
+    {
+      "id": "RQ-004",
+      "title": "Sistema de Combate",
+      "description": "Lógica de combate entre cards",
+      "type": "PROGRAMMING",
+      "priority": "CRITICAL",
+      "status": "TODO",
+      "assignee": "",
+      "estimate": "12h",
+      "dependencies": [
+        "RQ-001"
+      ],
+      "created_at": "2026-04-07T17:22:06.003359",
+      "updated_at": "2026-04-07T17:22:06.003359"
+    },
+    {
+      "id": "RQ-005",
+      "title": "Design de Cards",
+      "description": "Criar designs visuais para cards",
+      "type": "ART",
+      "priority": "HIGH",
+      "status": "TODO",
+      "assignee": "",
+      "estimate": "16h",
+      "dependencies": [
+        "RQ-001"
+      ],
+      "created_at": "2026-04-07T17:22:06.004714",
+      "updated_at": "2026-04-07T17:22:06.004714"
+    }
+  ]
+}

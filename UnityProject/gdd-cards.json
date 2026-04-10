@@ -1,0 +1,352 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "created_at": "2026-04-07T17:30:00.000000",
+    "last_updated": "2026-04-07T17:29:03.162377",
+    "total_cards": 13,
+    "completed_cards": 0,
+    "total_estimate_hours": 226,
+    "spent_hours": 0
+  },
+  "phases": {
+    "phase_1_concept": {
+      "name": "Fase 1: Conceito",
+      "description": "Definição básica do jogo",
+      "weeks": "1-2",
+      "cards": [
+        "RQ-GDD-001",
+        "RQ-GDD-002",
+        "RQ-GDD-003"
+      ]
+    },
+    "phase_2_design": {
+      "name": "Fase 2: Design Detalhado",
+      "description": "Desenvolvimento detalhado dos sistemas",
+      "weeks": "3-6",
+      "cards": [
+        "RQ-GDD-004",
+        "RQ-GDD-005",
+        "RQ-GDD-006",
+        "RQ-GDD-007"
+      ]
+    },
+    "phase_3_implementation": {
+      "name": "Fase 3: Implementação",
+      "description": "Desenvolvimento técnico e produção",
+      "weeks": "7-12",
+      "cards": [
+        "RQ-GDD-008",
+        "RQ-GDD-009",
+        "RQ-GDD-010"
+      ]
+    },
+    "phase_4_launch": {
+      "name": "Fase 4: Polimento e Lançamento",
+      "description": "Finalização e lançamento",
+      "weeks": "13-16",
+      "cards": [
+        "RQ-GDD-011",
+        "RQ-GDD-012",
+        "RQ-GDD-013"
+      ]
+    }
+  },
+  "cards": [
+    {
+      "id": "RQ-GDD-001",
+      "title": "Game Concept",
+      "description": "Definir conceito fundamental do jogo",
+      "type": "VISION",
+      "phase": "phase_1_concept",
+      "priority": "CRITICAL",
+      "status": "IN_PROGRESS",
+      "estimate_hours": 4,
+      "spent_hours": 0,
+      "dependencies": [],
+      "tasks": [
+        "Criar elevator pitch (30 segundos)",
+        "Definir unique selling points",
+        "Descrever target audience",
+        "Fazer competitive analysis"
+      ],
+      "created_at": "2026-04-07T17:30:00.000000",
+      "updated_at": "2026-04-07T17:29:03.162377",
+      "completed_tasks": []
+    },
+    {
+      "id": "RQ-GDD-002",
+      "title": "Core Mechanics",
+      "description": "Definir mecânicas centrais do jogo",
+      "type": "GAMEPLAY",
+      "phase": "phase_1_concept",
+      "priority": "CRITICAL",
+      "status": "TODO",
+      "estimate_hours": 6,
+      "spent_hours": 0,
+      "dependencies": [],
+      "tasks": [
+        "Definir core gameplay loop",
+        "Estabelecer win/lose conditions",
+        "Listar player actions principais",
+        "Design feedback systems"
+      ],
+      "created_at": "2026-04-07T17:30:00.000000",
+      "updated_at": "2026-04-07T17:30:00.000000",
+      "completed_tasks": []
+    },
+    {
+      "id": "RQ-GDD-003",
+      "title": "Visual Identity",
+      "description": "Estabelecer identidade visual do jogo",
+      "type": "ART & AUDIO",
+      "phase": "phase_1_concept",
+      "priority": "HIGH",
+      "status": "TODO",
+      "estimate_hours": 8,
+      "spent_hours": 0,
+      "dependencies": [],
+      "tasks": [
+        "Pesquisar art styles similares",
+        "Definir color palette",
+        "Coletar referências visuais",
+        "Criar mood board"
+      ],
+      "created_at": "2026-04-07T17:30:00.000000",
+      "updated_at": "2026-04-07T17:30:00.000000",
+      "completed_tasks": []
+    },
+    {
+      "id": "RQ-GDD-004",
+      "title": "World Building",
+      "description": "Construir o universo do jogo",
+      "type": "STORY",
+      "phase": "phase_2_design",
+      "priority": "HIGH",
+      "status": "TODO",
+      "estimate_hours": 12,
+      "spent_hours": 0,
+      "dependencies": [
+        "RQ-GDD-001"
+      ],
+      "tasks": [
+        "Desenvolver world lore e história",
+        "Design key locations",
+        "Criar factions e societies",
+        "Definir world rules e physics"
+      ],
+      "created_at": "2026-04-07T17:30:00.000000",
+      "updated_at": "2026-04-07T17:30:00.000000",
+      "completed_tasks": []
+    },
+    {
+      "id": "RQ-GDD-005",
+      "title": "Character Design",
+      "description": "Desenvolver personagens do jogo",
+      "type": "STORY",
+      "phase": "phase_2_design",
+      "priority": "HIGH",
+      "status": "TODO",
+      "estimate_hours": 10,
+      "spent_hours": 0,
+      "dependencies": [
+        "RQ-GDD-001"
+      ],
+      "tasks": [
+        "Design protagonist",
+        "Criar supporting characters",
+        "Desenvolver antagonists",
+        "Definir character arcs"
+      ],
+      "created_at": "2026-04-07T17:30:00.000000",
+      "updated_at": "2026-04-07T17:30:00.000000",
+      "completed_tasks": []
+    },
+    {
+      "id": "RQ-GDD-006",
+      "title": "Game Systems",
+      "description": "Detalhar sistemas de jogo",
+      "type": "GAMEPLAY",
+      "phase": "phase_2_design",
+      "priority": "CRITICAL",
+      "status": "TODO",
+      "estimate_hours": 16,
+      "spent_hours": 0,
+      "dependencies": [
+        "RQ-GDD-002"
+      ],
+      "tasks": [
+        "Design combat system detalhado",
+        "Criar progression system",
+        "Implementar economy system",
+        "Desenvolver social systems"
+      ],
+      "created_at": "2026-04-07T17:30:00.000000",
+      "updated_at": "2026-04-07T17:30:00.000000",
+      "completed_tasks": []
+    },
+    {
+      "id": "RQ-GDD-007",
+      "title": "UI/UX Design",
+      "description": "Design da interface do usuário",
+      "type": "ART & AUDIO",
+      "phase": "phase_2_design",
+      "priority": "HIGH",
+      "status": "TODO",
+      "estimate_hours": 8,
+      "spent_hours": 0,
+      "dependencies": [
+        "RQ-GDD-003"
+      ],
+      "tasks": [
+        "Design main menu",
+        "Criar HUD design",
+        "Definir navigation flow",
+        "Considerar accessibility"
+      ],
+      "created_at": "2026-04-07T17:30:00.000000",
+      "updated_at": "2026-04-07T17:30:00.000000",
+      "completed_tasks": []
+    },
+    {
+      "id": "RQ-GDD-008",
+      "title": "Technical Architecture",
+      "description": "Definir arquitetura técnica",
+      "type": "TECHNICAL",
+      "phase": "phase_3_implementation",
+      "priority": "CRITICAL",
+      "status": "TODO",
+      "estimate_hours": 6,
+      "spent_hours": 0,
+      "dependencies": [
+        "RQ-GDD-006"
+      ],
+      "tasks": [
+        "Selecionar tech stack",
+        "Definir architecture patterns",
+        "Estabelecer performance targets",
+        "Escolher development tools"
+      ],
+      "created_at": "2026-04-07T17:30:00.000000",
+      "updated_at": "2026-04-07T17:30:00.000000",
+      "completed_tasks": []
+    },
+    {
+      "id": "RQ-GDD-009",
+      "title": "Asset Production",
+      "description": "Produção de assets visuais e sonoros",
+      "type": "ART & AUDIO",
+      "phase": "phase_3_implementation",
+      "priority": "HIGH",
+      "status": "TODO",
+      "estimate_hours": 40,
+      "spent_hours": 0,
+      "dependencies": [
+        "RQ-GDD-003",
+        "RQ-GDD-007"
+      ],
+      "tasks": [
+        "Produzir arte 2D",
+        "Criar audio design",
+        "Desenvolver animações",
+        "Otimizar assets"
+      ],
+      "created_at": "2026-04-07T17:30:00.000000",
+      "updated_at": "2026-04-07T17:30:00.000000",
+      "completed_tasks": []
+    },
+    {
+      "id": "RQ-GDD-010",
+      "title": "Programming",
+      "description": "Desenvolvimento do código do jogo",
+      "type": "TECHNICAL",
+      "phase": "phase_3_implementation",
+      "priority": "CRITICAL",
+      "status": "TODO",
+      "estimate_hours": 60,
+      "spent_hours": 0,
+      "dependencies": [
+        "RQ-GDD-008"
+      ],
+      "tasks": [
+        "Implementar core systems",
+        "Programar gameplay",
+        "Desenvolver UI",
+        "Fazer integration testing"
+      ],
+      "created_at": "2026-04-07T17:30:00.000000",
+      "updated_at": "2026-04-07T17:30:00.000000",
+      "completed_tasks": []
+    },
+    {
+      "id": "RQ-GDD-011",
+      "title": "Quality Assurance",
+      "description": "Garantir qualidade do jogo",
+      "type": "QA & TESTING",
+      "phase": "phase_4_launch",
+      "priority": "CRITICAL",
+      "status": "TODO",
+      "estimate_hours": 20,
+      "spent_hours": 0,
+      "dependencies": [
+        "RQ-GDD-010"
+      ],
+      "tasks": [
+        "Fazer bug fixing",
+        "Executar balance testing",
+        "Otimizar performance",
+        "Realizar user experience testing"
+      ],
+      "created_at": "2026-04-07T17:30:00.000000",
+      "updated_at": "2026-04-07T17:30:00.000000",
+      "completed_tasks": []
+    },
+    {
+      "id": "RQ-GDD-012",
+      "title": "Content Creation",
+      "description": "Criar conteúdo final do jogo",
+      "type": "GAMEPLAY",
+      "phase": "phase_4_launch",
+      "priority": "HIGH",
+      "status": "TODO",
+      "estimate_hours": 24,
+      "spent_hours": 0,
+      "dependencies": [
+        "RQ-GDD-006",
+        "RQ-GDD-009"
+      ],
+      "tasks": [
+        "Fazer level design",
+        "Balancear cards",
+        "Criar tutorial",
+        "Desenvolver endgame content"
+      ],
+      "created_at": "2026-04-07T17:30:00.000000",
+      "updated_at": "2026-04-07T17:30:00.000000",
+      "completed_tasks": []
+    },
+    {
+      "id": "RQ-GDD-013",
+      "title": "Launch Preparation",
+      "description": "Preparar lançamento do jogo",
+      "type": "PRODUCTION",
+      "phase": "phase_4_launch",
+      "priority": "CRITICAL",
+      "status": "TODO",
+      "estimate_hours": 12,
+      "spent_hours": 0,
+      "dependencies": [
+        "RQ-GDD-011",
+        "RQ-GDD-012"
+      ],
+      "tasks": [
+        "Criar build final",
+        "Setup store page",
+        "Produzir marketing materials",
+        "Planejar release"
+      ],
+      "created_at": "2026-04-07T17:30:00.000000",
+      "updated_at": "2026-04-07T17:30:00.000000",
+      "completed_tasks": []
+    }
+  ]
+}
